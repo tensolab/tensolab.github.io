@@ -1,0 +1,1 @@
+var e=`/images/animals/%E9%B8%A2.webp`,t=`/images/animals/%E7%9C%BC%E9%95%9C%E7%8E%8B%E8%9B%87.webp`;export{e as n,t};
