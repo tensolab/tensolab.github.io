@@ -1,0 +1,1 @@
+import{t as e}from"./vidstack-BZ7BOaXb-CRjQyaLo.js";export{e as VideoProvider};
